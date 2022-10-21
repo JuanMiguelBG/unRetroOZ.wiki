@@ -2,6 +2,7 @@
 ![unRetroOZ](https://user-images.githubusercontent.com/20381196/155868200-7a5c8369-ce02-4328-8565-578891520a8e.png)
 
 Thanks to:
+* SouthOZ for his work on RetroOZ
 * Baco for his work on EmulationStation and his kernel tweaks
 * Christian for his work on ArkOS and Portmaster
 * DiegoFnz for his work on the RGB10Max 2
